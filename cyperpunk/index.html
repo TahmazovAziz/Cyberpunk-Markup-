@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/reset.css">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/n.css">
+	<link rel="stylesheet" href="css/swiper-bundle.min.css">
+	<title>Document</title>
+</head>
+<body>
+	<div class="progress-line">
+		<div class="progress-line__item">
+			
+		</div>
+	</div>
+	<div class="wrapper">
+		<header class="header">
+			<div class="container">
+			<div class="header_links">
+				
+				<a href="#" class="a">
+					<div class="logo">
+						<img src="images/logo.svg" alt="">
+					</div>
+					<nav>
+						<ul class="links_menu">
+							<li><a href="#"><img src="images/youtube.svg" alt=""></a></li>
+							<li><a href="#"><img src="images/vk.svg" alt=""></a></li>
+							<li><a href="#"><img src="images/twiter.svg" alt=""></a></li>
+							<li><a href="#"><img src="images/twich.svg" alt=""></a></li>
+						</ul>
+					</nav>
+				</a>
+			</div>			
+			</div>
+		</header>
+		<main class="main">
+			<section class="top">
+				
+				<div class="swiper mySwiper">
+				    <div class="swiper-wrapper">
+				    <div class="swiper-slide">
+				    		<picture class="slide-w">
+								<source srcset='images/bike-mobile.jpg' media=(max-width:768px)>
+								<source srcset='images/bike-1024.jpg' media=(max-width:1024px)>
+								<img class="a-image" src="images/bike.jpg" alt="">
+							</picture>
+				    </div>
+				    <div class="swiper-slide">
+				    		<picture class="slide-w">
+								<source srcset='images/car-mobile.jpg' media=(max-width:768px)>
+								<source srcset='images/car-1024.jpg' media=(max-width:1024px)>
+								<img class="a-image" src="images/car.jpg" alt="">
+							</picture>
+				    </div>
+				    <div class="swiper-slide">
+				    		<picture class="slide-w">
+								<source srcset='images/main-mobile.jpg' media=(max-width:768px)>
+								<source srcset='images/main-1024.jpg' media=(max-width:1024px)>
+								<img class="a-image" src="images/main.jpg" alt="">
+							</picture>
+				    </div>
+					</div>
+				</div>
+				<div class="container platform-relative">
+						
+						<div class="platfoms">
+							<h1><b>Доступно на всех платформах</b></h1>
+							<a href="#" class="more">Узнать больше</a>
+						</div>	
+				</div>
+			</section>
+			<section class="night-city">
+				<div class="container">				
+					<h1 class="title">Найт-Сити изменит тебя навсегда!</h1>
+					<p class="subtitle"><span class="blue_color">Cyberpunk 2077</span>— приключенческая ролевая игра, действие которой происходит в мегаполисе Найт-Сити, где власть, роскошь и модификации тела ценятся выше всего. Ты играешь за V, наёмника в поисках устройства, позволяющего обрести бессмертие. Ты сможешь менять киберимпланты, навыки и стиль игры своего персонажа, исследуя открытый мир, где твои поступки влияют на ход сюжета и всё, что тебя окружает.</p>
+					<div class="images">
+						<div class="small_images">
+							<img class="city1 small_image  night-img scroll-item" src="images/night-city1.png" alt="">
+							<img class="city2 small_image  night-img scroll-item" src="images/night-city2.png" alt="">
+						</div>
+
+						<img class="city3 night-img  scroll-item" src="images/night-city3.png" alt="">
+					</div>
+				</div>
+			</section>
+			<section class="play_win">
+				<div class="container">
+						<div class="title title_play_win">
+							<img src="images/sale.svg" alt="">
+							<img src="images/consols-mobile.png" class="hidden_class mob_con" alt="">
+							<h1 class="play_win_text">Играй и выигрывай!</h1>
+						</div>
+						<p class="subtitle play_win_subtitle">Играй в <span class="blue_color">Cyberpunk 2077</span> и получи возможность выиграть консоль <span class="blue_color">Xbox Series X</span> или <span class="blue_color">Sony PlayStation 5!</span> Заполни форму ниже и приложи скриншот о покупке игры. Итоги розыгрыша будут подведены 1 февраля. Удачи! ;)</p>
+						<div class="form-image">							
+							<form action="">
+								<label for="name" class="hidden_class">name</label>
+								<input class="text_input" id="name" type="text" placeholder="Как тебя зовут?">
+								
+								<label for="email" class="hidden_class">email</label>
+								<input class="text_input" id="email" placeholder="Твой е-mail" type="email">
+
+						        <label for="upload" class="upload_file"><span class="underline">Прикрепить скриншот</span><br>.png / .jpg / .pdf</label>
+						        <input id="upload" class="hidden_class" type="file"/>
+						        <button class="submit_btn" type="submit">Отправить</button>
+						        	<div class="checkbox">			        	
+							        	<label for="allow">
+								        	<input id="allow" class="real_checkbox" type="checkbox">
+								        	<span class="custom_checkbox"></span>
+							        		Согласен на обработку персональных данных
+							        	</label>
+						        	</div>
+							</form>
+						<div class="play_win_images">
+							<picture class="consols">
+								<source srcset='images/consols-mobile.png' media=(max-width:768px)>
+								<source srcset='images/consols-1024.png' media=(max-width:1024px)>
+								<img class="consols-image" src="images/consols.png" alt="">
+							</picture>
+						</div>
+						</div>
+				</div>
+			</section>
+			<section class="game_immersion">
+				<div class="container game">					
+					<div class="sponsor">
+						<div class="monitor">
+							<img class="monitor" src="images/monitor.svg" alt="">
+						</div>
+						<div class="subtitle game_subtitle">			
+							<div class="sponsor_logo">
+								<img src="images/sponsor_image.svg" alt="">
+							</div>
+							<div class="hr_image">
+								<img src="images/image.svg" alt="">
+							</div>
+							<div class="logo">
+								<img src="images/logo.svg" alt="">
+							</div>
+						</div>
+					</div>	
+					<div class="text">
+						<h1 class="title">Полное погружение вместе с HP</h1>
+						
+							
+						<p class="subtitle game_text_subtitle">Погрузись в современные экшен-игры с реалистичным изображением с помощью монитора с диагональю 23,8 дюйма, созданном для отображения максимально насыщенных цветов. Успевай реагировать на любые события с временем отклика 1 мс и частотой в 144 Гц!</p>
+						
+						<ul class="game_info">
+							<li class="info_item">
+								<img src="images/colors.svg" alt="">
+								<p>Яркие насыщенные цвета</p>
+							</li>
+							<li class="info_item">
+								<img src="images/stars.svg" alt="">
+								<p>Кристальная четкость изображения</p>
+							</li>
+							<li class="info_item">
+								<img src="images/blocks.svg" alt="">
+								<p>Быстрые движения и плавный геймплей</p>
+							</li>
+							<li class="info_item"><a href="#" class="more">Подробнее</a></li>
+						</ul>
+					</div>			
+				</div>
+			</section>
+			<section class="buy_game">
+					<div class="disks">
+						
+					</div>
+				<div class="container play_win_container">				
+					<div class="discrip game_info">
+						<h1 class="title">Купить игру Cyberpunk 2077</h1>
+						<h3 class=""><b class=" buy_game_subtitle blue_color">В комплект входит:</b></h3>
+						<ul class="buy_game_list ">
+							<li class="info_item">
+								<img src="images/disk_icon.svg" alt="">
+								<p>Футляр с игровыми дисками</p>
+							</li>
+							<li class="info_item">
+								<img src="images/code_icon.svg" alt="">
+								<p>Футляр с кодом для загрузки игры и дисками (pc)</p>
+							</li>
+							<li class="info_item">
+								<img src="images/directory.svg" alt="">
+								<p>Справочник с информацией об игровом мире</p>
+							</li>
+						</ul>
+						<h3 class="buy_game_subtitle "><b class="blue_color">Выберите платформу:</b></h3>
+						<div class="platforms">
+							<img src="images/pc.svg" alt="">
+							<img src="images/xbox.svg" alt="">
+							<img src="images/stadia.svg" alt="">
+							<img src="images/ps-4.svg" alt="">
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+		<footer class="footer">
+			<section class="security_policy">
+			<div class="container">
+				<div class="policy_container">
+					
+				<div class="logos">
+					<div class="logo">
+						<img src="images/logo.svg" alt="">
+					</div>
+					<div class="logo_company">
+						<img src="images/logo_company.svg" alt="">
+					</div>
+				</div>
+				<div class="policy_links">
+					<ul class="policy_list">
+						<li><a href="#">Лицензия</a></li>
+						<li><a href="#">Политика конфиденциальности</a></li>
+					</ul>
+				</div>
+				</div>
+			</div>
+			</section>
+				<div class="all_right">
+					<p>CD PROJEKT®, Cyberpunk®, Cyberpunk 2077®</p>
+				</div>
+		</footer>
+		<script src="js/swiper-bundle.min.js"></script>
+		<script src="js/script.js"></script>
+		<script src="js/scroll.js"></script>
+	</div>
+</body>
+</html>
